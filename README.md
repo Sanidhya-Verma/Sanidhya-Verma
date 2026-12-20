@@ -11,7 +11,8 @@ I am a B.Tech Computer Science student at IIST insterested on working and learni
   * Implemented projective camera geometry, covariance transformations, and multi-view point-cloud stitching/deduplication to export `.ply` reconstructions.
 
 * **[Chess-Bot](https://github.com/Sanidhya-Verma/Chess-Bot)** — Chess engine in Python & C++.
-  * Built the Monte Carlo Tree Search (**MCTS**) module (node structures, move priors, positional bonuses, and test suites) and benchmarked it against Random, Minimax, and Alpha-Beta agents.
+  * Engineered core Monte Carlo Tree Search (**MCTS**) components—the search tree node structure, domain-specific move priors, and positional evaluation
+  * bonuses—to guide move selection and tree expansion and back-propogation.
 
 * **[Electronic-Voting-Machine](https://github.com/Sanidhya-Verma/Electronic-Voting-Machine)** — Verilog HDL implementation of an EVM deployed on a PYNQ-Z2 FPGA.
   * Owned the front-end input conditioning & token security subsystem: 1 kHz clock-divided debouncer, 4-bit shift-register button conditioner, multi-press fault detector, and 100-bit hardware voter token bitmap.
