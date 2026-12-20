@@ -1,4 +1,4 @@
-### Hi, My name is Sanidhya Verma
+### Hello, My name is Sanidhya Verma
 
 I am a B.Tech Computer Science student at IIST insterested on working and learning in fields of systems, computer vision, and AI/ML.
 
